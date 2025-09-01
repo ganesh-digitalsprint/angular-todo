@@ -1,14 +1,22 @@
 import { Component } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
 import { HeaderComponent } from './header/header.component';
-import { UserComponent } from './user/user.component';
+import { UserInputComponent } from "./user-input/user-input.component";
 
 @Component({
   selector: 'app-root',
-  imports: [ HeaderComponent,UserComponent],
+  imports: [HeaderComponent, UserInputComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
 export class AppComponent {
   title = 'first-angular-project';
+
+  calculateInvestmentResults(data:{
+    currentSavings:number,
+    yearlyContribution:number,
+    expectedReturn:number,
+    duration:number
+  }){
+    console.log(data);
+  }
 }

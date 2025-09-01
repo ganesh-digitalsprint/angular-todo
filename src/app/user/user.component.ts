@@ -1,5 +1,6 @@
 import { Component, computed, signal } from '@angular/core';
 import { DUMMY_USERS } from '../dummy-user';
+import { NgIf } from '@angular/common';
 
 const randomNumber=Math.floor(Math.random()*DUMMY_USERS.length)
 
@@ -11,9 +12,12 @@ const randomNumber=Math.floor(Math.random()*DUMMY_USERS.length)
   styleUrl: './user.component.css'
 })
 export class UserComponent {
-
+show=false
 selectedUsers=signal(DUMMY_USERS[randomNumber])  
 
+// get imagePath(){
+//   return '../../assets/images/profile-images/'+this.selectedUsers.avatar
+// }
 imagePath=computed(()=>'../../assets/images/profile-images/'+this.selectedUsers().avatar)
 
 userClick(){
