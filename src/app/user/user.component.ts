@@ -1,6 +1,5 @@
 import { Component, computed, signal } from '@angular/core';
 import { DUMMY_USERS } from '../dummy-user';
-import { NgIf } from '@angular/common';
 
 const randomNumber=Math.floor(Math.random()*DUMMY_USERS.length)
 
